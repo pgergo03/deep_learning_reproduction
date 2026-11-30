@@ -1,8 +1,13 @@
 __pycache__
 logs/*
+logs_0
 Models/*
+Models_0
 mult_adv/*
+mult_adv_0
 CW_adv/*
+CW_adv_0
 Results/*
+Results_0
 cifar*
 table*

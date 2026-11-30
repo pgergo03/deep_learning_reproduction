@@ -152,7 +152,7 @@ test_loader = DataLoader(cifartest, batch_size=batch_size, shuffle=True, generat
 model = models.efficientnet_b0().to(device)
 
 
-bil_layer = Bil_layer(kernel_size=kernel_size, bil = bil, sigma_color=sigma_color, sigma_space=sigma_spatial, blur = blur, noise = noise, median=med, sup = sup, JPEG=Jpeg,  q = q, device=device, noise_first=bool(args.noise_first)).to(device)
+bil_layer = Bil_layer(kernel_size=kernel_size, bil = bil, sigma_color=sigma_color, color2=color2, sigma_space=sigma_spatial, blur = blur, noise = noise, median=med, sup = sup, JPEG=Jpeg,  q = q, device=device, noise_first=bool(args.noise_first)).to(device)
 if(preproc):    
     model = torch.nn.Sequential(bil_layer,model)
     
