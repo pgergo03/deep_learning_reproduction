@@ -66,7 +66,7 @@ A model that already exists for the same seed is not retrained. Delete its files
 
 ## Seeds used
 
-21, 42, 85467, 998244353
+21, 42, 85467, 461208, 535987, 998244353
 
 ## Aggregate over seeds
 
